@@ -1,0 +1,7 @@
+{
+  "name": "NEON BLADE",
+  "description": "A motion-controlled boxing game where you fight AI-generated voxel monsters. Use your webcam and real punches to break the blocks!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
